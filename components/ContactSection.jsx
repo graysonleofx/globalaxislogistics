@@ -198,7 +198,7 @@ const ContactSection = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold text-slate-800 mb-1">WhatsApp</h4>
-                  <p className="text-gray-600">+1 (873) 897-6946</p>
+                  <p className="text-gray-600">+1 (672) 824-2064</p>
                 </div>
               </div>
 
