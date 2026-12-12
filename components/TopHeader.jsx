@@ -15,7 +15,7 @@ export default function TopHeader() {
           </a>
           <a href="tel:+1 (672) 824-2064" className="inline-flex items-center gap-2 hover:text-cyan-300 transition-colors">
             <i className="ri-phone-line text-cyan-300 text-base"></i>
-            +1 (672) 824-2064
+            +1 (612) 502-9472
           </a>
           <span className="inline-flex items-center gap-2 text-slate-300">
             <i className="ri-time-line text-cyan-300 text-base"></i>
